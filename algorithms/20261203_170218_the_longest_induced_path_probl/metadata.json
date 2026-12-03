@@ -1,0 +1,12 @@
+{
+  "topic": "The Longest Induced Path Problem: Approximation Hardness, Primal Heuristics, and MIP",
+  "language": "Ruby",
+  "extension": ".rb",
+  "category": "ruby",
+  "timestamp_utc": "2026-12-03T17:02:18.912070+00:00",
+  "source_file": "main.rb",
+  "files": [
+    "core.rb",
+    "main.rb"
+  ]
+}

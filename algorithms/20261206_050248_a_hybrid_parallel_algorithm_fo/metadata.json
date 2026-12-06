@@ -1,0 +1,13 @@
+{
+  "topic": "A hybrid parallel algorithm for large sparse linear systems",
+  "language": "Ruby",
+  "extension": ".rb",
+  "category": "ruby",
+  "timestamp_utc": "2026-12-06T05:02:48.149001+00:00",
+  "source_file": "main.rb",
+  "files": [
+    "types.rb",
+    "engine.rb",
+    "main.rb"
+  ]
+}

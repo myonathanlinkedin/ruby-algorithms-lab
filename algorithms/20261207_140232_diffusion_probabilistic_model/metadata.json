@@ -1,0 +1,12 @@
+{
+  "topic": "Diffusion probabilistic model for Tibetan painted sketch extraction",
+  "language": "Ruby",
+  "extension": ".rb",
+  "category": "ruby",
+  "timestamp_utc": "2026-12-07T14:02:32.216109+00:00",
+  "source_file": "main.rb",
+  "files": [
+    "core.rb",
+    "main.rb"
+  ]
+}

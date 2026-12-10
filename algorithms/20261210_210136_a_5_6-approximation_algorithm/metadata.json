@@ -1,0 +1,12 @@
+{
+  "topic": "A 5/6-Approximation Algorithm for General Weighted MAX-SAT",
+  "language": "Ruby",
+  "extension": ".rb",
+  "category": "ruby",
+  "timestamp_utc": "2026-12-10T21:01:36.843142+00:00",
+  "source_file": "main.rb",
+  "files": [
+    "core.rb",
+    "main.rb"
+  ]
+}

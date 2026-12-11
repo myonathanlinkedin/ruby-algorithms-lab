@@ -1,0 +1,12 @@
+{
+  "topic": "Optimal Bounds for Differentially Private All-Pairs Shortest Paths",
+  "language": "Ruby",
+  "extension": ".rb",
+  "category": "ruby",
+  "timestamp_utc": "2026-12-11T20:02:56.105038+00:00",
+  "source_file": "main.rb",
+  "files": [
+    "core.rb",
+    "main.rb"
+  ]
+}

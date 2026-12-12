@@ -1,0 +1,12 @@
+{
+  "topic": "Filter\u2010Sketch: A two\u2010layer sketch for entropy estimation in the data plane",
+  "language": "Ruby",
+  "extension": ".rb",
+  "category": "ruby",
+  "timestamp_utc": "2026-12-12T23:02:27.275298+00:00",
+  "source_file": "main.rb",
+  "files": [
+    "core.rb",
+    "main.rb"
+  ]
+}

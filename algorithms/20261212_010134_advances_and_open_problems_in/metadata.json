@@ -1,0 +1,12 @@
+{
+  "topic": "Advances and Open Problems in Federated Learning",
+  "language": "Ruby",
+  "extension": ".rb",
+  "category": "ruby",
+  "timestamp_utc": "2026-12-12T01:01:34.721274+00:00",
+  "source_file": "main.rb",
+  "files": [
+    "core.rb",
+    "main.rb"
+  ]
+}

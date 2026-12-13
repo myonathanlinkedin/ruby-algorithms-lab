@@ -1,0 +1,13 @@
+{
+  "topic": "On the Maximum F F \u2010Free Induced Subgraphs in Kt K \u209c \u2010Free Graphs",
+  "language": "Ruby",
+  "extension": ".rb",
+  "category": "ruby",
+  "timestamp_utc": "2026-12-13T20:03:00.990794+00:00",
+  "source_file": "main.rb",
+  "files": [
+    "types.rb",
+    "engine.rb",
+    "main.rb"
+  ]
+}

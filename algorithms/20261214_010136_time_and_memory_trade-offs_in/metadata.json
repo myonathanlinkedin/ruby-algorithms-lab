@@ -1,0 +1,12 @@
+{
+  "topic": "Time and Memory Trade-Offs in Shortest-Path Algorithms Across Graph Topologies",
+  "language": "Ruby",
+  "extension": ".rb",
+  "category": "ruby",
+  "timestamp_utc": "2026-12-14T01:01:36.923192+00:00",
+  "source_file": "main.rb",
+  "files": [
+    "core.rb",
+    "main.rb"
+  ]
+}

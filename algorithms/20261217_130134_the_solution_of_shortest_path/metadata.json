@@ -1,0 +1,12 @@
+{
+  "topic": "The solution of shortest path and critical path in directed graph",
+  "language": "Ruby",
+  "extension": ".rb",
+  "category": "ruby",
+  "timestamp_utc": "2026-12-17T13:01:34.514521+00:00",
+  "source_file": "main.rb",
+  "files": [
+    "core.rb",
+    "main.rb"
+  ]
+}

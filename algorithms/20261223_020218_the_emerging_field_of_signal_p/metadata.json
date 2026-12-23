@@ -1,0 +1,13 @@
+{
+  "topic": "The emerging field of signal processing on graphs",
+  "language": "Ruby",
+  "extension": ".rb",
+  "category": "ruby",
+  "timestamp_utc": "2026-12-23T02:02:18.611257+00:00",
+  "source_file": "main.rb",
+  "files": [
+    "types.rb",
+    "engine.rb",
+    "main.rb"
+  ]
+}

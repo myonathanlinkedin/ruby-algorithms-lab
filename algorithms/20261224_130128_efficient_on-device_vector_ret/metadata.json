@@ -1,0 +1,12 @@
+{
+  "topic": "Efficient On-Device Vector Retrieval with Matryoshka Adaptive Dimension",
+  "language": "Ruby",
+  "extension": ".rb",
+  "category": "ruby",
+  "timestamp_utc": "2026-12-24T13:01:28.842078+00:00",
+  "source_file": "main.rb",
+  "files": [
+    "core.rb",
+    "main.rb"
+  ]
+}

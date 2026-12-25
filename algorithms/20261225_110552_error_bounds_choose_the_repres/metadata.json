@@ -1,0 +1,12 @@
+{
+  "topic": "Error Bounds Choose the Representation in Scientific Data Compression",
+  "language": "Ruby",
+  "extension": ".rb",
+  "category": "ruby",
+  "timestamp_utc": "2026-12-25T11:05:52.692650+00:00",
+  "source_file": "main.rb",
+  "files": [
+    "core.rb",
+    "main.rb"
+  ]
+}

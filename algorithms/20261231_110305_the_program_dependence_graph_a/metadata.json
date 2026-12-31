@@ -1,0 +1,11 @@
+{
+  "topic": "The program dependence graph and its use in optimization",
+  "language": "Ruby",
+  "extension": ".rb",
+  "category": "ruby",
+  "timestamp_utc": "2026-12-31T11:03:05.047703+00:00",
+  "source_file": "types.rb",
+  "files": [
+    "types.rb"
+  ]
+}

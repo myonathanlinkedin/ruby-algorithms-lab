@@ -1,0 +1,12 @@
+{
+  "topic": "An FPTAS for Dynamic Multiobjective Shortest Path Problems",
+  "language": "Ruby",
+  "extension": ".rb",
+  "category": "ruby",
+  "timestamp_utc": "2026-12-31T02:03:22.125379+00:00",
+  "source_file": "main.rb",
+  "files": [
+    "core.rb",
+    "main.rb"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "topic": "ZeroCDC: One-to-Many Database Replication Without a Change Log",
+  "language": "Ruby",
+  "extension": ".rb",
+  "category": "ruby",
+  "timestamp_utc": "2027-01-02T17:01:59.627803+00:00",
+  "source_file": "main.rb",
+  "files": [
+    "types.rb",
+    "engine.rb",
+    "main.rb"
+  ]
+}
